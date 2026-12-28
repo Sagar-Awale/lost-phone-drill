@@ -1,4 +1,4 @@
-### 10. Lost-phone drill
+# Lost-phone drill
 
 **Problem:** Login codes, passkeys and backups often all live on one phone. People find out which accounts they're locked out of only after they lose it.
 
