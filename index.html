@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lost-phone drill</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div>
+        <h1>Lost-phone drill</h1>
+        <p class="subtitle">
+          List how each of your accounts can be recovered, then pretend to lose your phone.
+        </p>
+      </div>
+      <div class="toolbar">
+        <button id="btn-drill" class="btn btn-danger" type="button">Lose my phone</button>
+        <button id="btn-sample" class="btn btn-secondary" type="button">Load sample accounts</button>
+        <button id="btn-clear" class="btn btn-ghost" type="button">Delete all data</button>
+      </div>
+    </header>
+
+    <aside class="privacy-notice" role="note">
+      <strong>Never enter secrets here.</strong>
+      This page records only <em>how</em> accounts are recovered and <em>where</em> each method lives —
+      never passwords, login codes, keys, or recovery phrases. Your list stays only in this browser and works completely offline.
+    </aside>
+
+    <main class="layout">
+      <section class="panel" aria-labelledby="accounts-heading">
+        <div class="panel-header">
+          <h2 id="accounts-heading">Your accounts</h2>
+          <span id="account-count" class="muted">0 accounts</span>
+        </div>
+
+        <form id="add-account-form" class="add-account-form">
+          <label class="sr-only" for="new-account-name">Account name</label>
+          <input
+            id="new-account-name"
+            type="text"
+            placeholder="Add an account (e.g. Primary Email, Bank, GitHub)"
+            autocomplete="off"
+            required
+          >
+          <button class="btn btn-primary" type="submit">Add account</button>
+        </form>
+
+        <div id="accounts-list" class="accounts-list"></div>
+      </section>
+
+      <section class="panel" aria-labelledby="results-heading">
+        <div class="panel-header">
+          <h2 id="results-heading">Drill results</h2>
+          <button id="btn-reset-drill" class="btn btn-ghost btn-sm" type="button" hidden>
+            End drill
+          </button>
+        </div>
+
+        <div id="drill-results" class="drill-results"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="src/engine.js"></script>
+  <script src="src/sample-data.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
